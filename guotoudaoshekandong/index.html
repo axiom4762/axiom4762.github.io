@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国偷盗摄_防范偷拍盗摄指南_隐私安全资讯</title>
+<meta name="description" content="国偷盗摄专题聚焦偷拍盗摄防范，提供法律解读、隐私安全知识、取证举报流程与场所自查指南，助你守护个人隐私安全。">
+<meta name="keywords" content="国偷盗摄,偷拍,盗摄,隐私安全,防范偷拍,举报流程">
+<meta name="robots" content="index, follow">
+<meta name="author" content="隐私安全观察站">
+<meta name="theme-color" content="#0f3d5c">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1f7a8c;
+  --accent:#e8a33d;
+  --accent-deep:#c9791a;
+  --ink:#16303f;
+  --ink-soft:#45606f;
+  --line:#d8e3e9;
+  --bg:#f4f8fa;
+  --bg-soft:#e8f1f5;
+  --white:#ffffff;
+  --ok:#2e8b57;
+  --danger:#b93b3b;
+  --shadow:0 6px 24px rgba(15,61,92,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{color:var(--accent-deep);text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand);margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+ul,ol{margin:0 0 1em;padding-left:1.3em;color:var(--ink-soft);}
+li{margin-bottom:.4em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#1c1400;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:clamp(1.1rem,2vw,1.4rem);font-weight:800;color:var(--brand);
+  letter-spacing:1px;display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--ink-soft);letter-spacing:2px;}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2);}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  color:var(--ink);font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--bg-soft);color:var(--brand);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 85% -10%,rgba(31,122,140,.30),transparent 65%),
+    radial-gradient(800px 360px at 5% 110%,rgba(232,163,61,.18),transparent 60%),
+    linear-gradient(160deg,#0f3d5c,#14506f 60%,#134b63);
+  color:#eaf4f8;
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2.2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -55% 60%;
+  height:60%;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%);
+}
+.hero h1{color:#fff;}
+.hero p{color:#cfe4ec;max-width:62ch;font-size:clamp(1rem,1.6vw,1.12rem);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;color:#e8f6fa;margin-bottom:1rem;
+}
+.hero-badge .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);flex:0 0 auto;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.62rem 1.2rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#241800;box-shadow:0 6px 18px rgba(232,163,61,.35);}
+.btn-primary:hover{background:#f2b65a;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf4f8;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.20);color:#fff;}
+.hero-panel{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{color:#fff;font-size:1.05rem;margin-bottom:.7rem;}
+.hero-list{list-style:none;margin:0;padding:0;}
+.hero-list li{display:flex;gap:.6rem;color:#d6e9f0;font-size:.94rem;margin-bottom:.6rem;}
+.hero-list .num{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:rgba(232,163,61,.22);color:var(--accent);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div{color:#cfe4ec;font-size:.86rem;}
+.hero-stats strong{display:block;color:#fff;font-size:1.35rem;line-height:1.2;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:66ch;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{margin-bottom:0;}
+.alt-bg{background:var(--bg-soft);}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(15,61,92,.16);border-color:#bfd6e0;}
+.card h3{margin-bottom:.5rem;}
+.card p:last-child{margin-bottom:0;}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-2);
+  background:var(--bg-soft);border-radius:999px;padding:.1rem .6rem;margin-bottom:.55rem;
+}
+.icon-badge{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--bg-soft),#d8e9ef);color:var(--brand);
+  font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+
+/* knowledge list */
+.know-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.know-item{
+  background:var(--white);border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:12px;padding:1.05rem 1.2rem;box-shadow:var(--shadow);
+}
+.know-item h3{font-size:1.05rem;margin-bottom:.35rem;}
+.know-item p{margin:0;font-size:.95rem;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink);
+  padding:.4rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem;}
+.search-wrap input{
+  flex:1 1 240px;min-width:0;padding:.65rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:var(--white);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,122,140,.18);}
+.search-hint{font-size:.88rem;color:var(--ink-soft);}
+.empty-tip{
+  display:none;background:#fdf4e6;border:1px dashed var(--accent-deep);color:#7a4a08;
+  padding:.9rem 1.1rem;border-radius:12px;font-size:.93rem;
+}
+
+/* case cards with media */
+.case-card{overflow:hidden;padding:0;display:flex;flex-direction:column;}
+.case-card img{width:100%;height:180px;object-fit:cover;}
+.case-body{padding:1.1rem 1.2rem 1.25rem;}
+.case-meta{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-soft);margin-bottom:.55rem;}
+.case-actions{display:flex;gap:.5rem;align-items:center;margin-top:.9rem;flex-wrap:wrap;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.32rem .7rem;border-radius:999px;font-size:.83rem;font-weight:600;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+.act-btn.liked{background:#fdeaea;border-color:#e6a5a5;color:var(--danger);}
+.act-btn.saved{background:#eaf5ef;border-color:#a8d5bd;color:var(--ok);}
+
+/* faq */
+.faq{max-width:900px;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--bg-soft);}
+.faq-q .arrow{transition:transform .22s ease;color:var(--brand-2);flex:0 0 auto;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem;}
+.faq-a p{padding-top:.2rem;margin-bottom:1rem;font-size:.95rem;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem 1.5rem;margin:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-8.5px;top:.45rem;width:14px;height:14px;
+  border-radius:50%;background:var(--white);border:3px solid var(--brand-2);
+}
+.timeline h3{font-size:1rem;margin-bottom:.25rem;}
+.timeline time{font-size:.82rem;color:var(--brand-2);font-weight:700;display:block;margin-bottom:.2rem;}
+.timeline p{font-size:.93rem;margin:0;}
+
+/* author / cta */
+.author-box{
+  display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:center;
+  background:linear-gradient(135deg,#0f3d5c,#1f6a80);color:#eaf4f8;
+  border-radius:var(--radius);padding:1.5rem 1.6rem;box-shadow:var(--shadow);
+}
+.author-box .avatar{
+  width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.15);
+  display:grid;place-items:center;font-size:1.6rem;font-weight:800;color:#fff;border:2px solid rgba(255,255,255,.4);
+}
+.author-box h3{color:#fff;margin-bottom:.3rem;}
+.author-box p{color:#cfe4ec;margin-bottom:.7rem;font-size:.93rem;}
+.author-box .btn{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4);}
+
+/* footer */
+.site-footer{background:#0c3049;color:#bfd6e0;padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{color:#a9c6d3;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#bfd6e0;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb0c0;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 30px rgba(15,61,92,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,32,46,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1.2rem;z-index:180;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:var(--white);border-radius:16px;max-width:480px;width:100%;
+  padding:1.5rem 1.6rem;box-shadow:0 30px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.94rem;}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--bg-soft);
+  width:2rem;height:2rem;border-radius:50%;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.modal-close:hover{background:var(--line);}
+
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,61,92,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-2);transform:translateY(-2px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{flex:1 1 100%;margin-left:0;display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem;}
+  .main-nav a{padding:.6rem .8rem;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .know-list{grid-template-columns:1fr;}
+  .author-box{grid-template-columns:1fr;text-align:left;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="国偷盗摄首页">
+      <span class="logo-mark" aria-hidden="true">隐</span>
+      <span>国偷盗摄<small>隐私安全观察站</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      ☰ 菜单
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">现状洞察</a></li>
+        <li><a href="#types">手法识别</a></li>
+        <li><a href="#legal">法律边界</a></li>
+        <li><a href="#cases">案例观察</a></li>
+        <li><a href="#guide">自查指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><span class="dot" aria-hidden="true"></span>隐私安全专题 · 持续更新</span>
+        <h1>国偷盗摄：看懂偷拍盗摄手法，守住个人隐私边界</h1>
+        <p>从酒店客房到更衣室、从公共交通到试衣间，偷拍盗摄的风险往往藏在日常细节里。本专题围绕国偷盗摄相关话题，梳理常见设备、常见场所、法律责任与取证举报流程，用可执行的方法帮助个人与场所经营者建立隐私防线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看自查清单</a>
+          <a class="btn btn-ghost" href="#legal">了解法律边界</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 类</strong>高风险场所</div>
+          <div><strong>12 项</strong>自查要点</div>
+          <div><strong>3 步</strong>取证举报流程</div>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="快速阅读要点">
+        <h2>三分钟抓到重点</h2>
+        <ul class="hero-list">
+          <li><span class="num">1</span><span>偷拍盗摄设备正朝小型化、伪装化发展，烟感、插座、挂钩都可能成为外壳。</span></li>
+          <li><span class="num">2</span><span>入住与试衣前，用手电斜照反光点，往往比肉眼扫视更有效。</span></li>
+          <li><span class="num">3</span><span>发现可疑设备不要擅自拆毁，先固定证据、保留现场并报警。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">现状洞察</span>
+        <h2>国偷盗摄话题为何持续被关注</h2>
+        <p>偷拍盗摄并非单一行为，它横跨设备销售、场所管理、内容传播与个人防护多个环节。围绕国偷盗摄的讨论之所以长期存在，是因为风险场景高度分散，而多数人对识别方法和处置流程并不熟悉。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">设</div>
+          <h3>设备门槛在下降</h3>
+          <p>微型摄像头、针孔镜头与无线传输模块的体积不断缩小，部分设备外观接近充电头、时钟或挂钩。设备越隐蔽，越需要依靠反光检查与信号排查等方法来发现。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">场</div>
+          <h3>场所场景更复杂</h3>
+          <p>短租民宿、共享更衣室、公共卫生间与公共交通是偷拍盗摄讨论中出现频率较高的场景。场所流动性强、管理责任分散，使日常巡查容易被忽略。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">识</div>
+          <h3>认知仍有空白</h3>
+          <p>不少人对偷拍盗摄的印象仍停留在“看到镜头才算”，忽视了镜头可能正对床铺、淋浴区或更衣区，也忽视了存储卡与云端传输的存在。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">法</div>
+          <h3>责任链条清晰</h3>
+          <p>从安装、拍摄到传播，偷拍盗摄各环节都可能触及法律责任。场所经营者若未尽到安全保障义务，也可能承担相应民事赔偿责任。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">证</div>
+          <h3>取证方式有讲究</h3>
+          <p>发现可疑设备时，拍照录像应同时记录时间、地点与设备位置关系。直接拆卸可能破坏证据，也可能引发争议，稳妥做法是保留现场并联系警方。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">防</div>
+          <h3>防护可以前置</h3>
+          <p>入住前检查、试衣前观察、发现异常及时举报，这些低成本动作能显著降低风险。国偷盗摄防范的核心不是恐慌，而是形成稳定习惯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="types">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">手法识别</span>
+        <h2>偷拍盗摄的常见手法与识别思路</h2>
+        <p>了解手法的价值在于把抽象的警惕变成具体的动作。以下分类覆盖设备伪装、拍摄角度与传输方式三个维度，便于在真实场景中快速判断。</p>
+      </div>
+      <div class="know-list">
+        <div class="know-item">
+          <h3>伪装成日用品</h3>
+          <p>烟雾报警器、插座面板、挂钩、闹钟、路由器是最常见的伪装外壳。检查时应关注本不该出现的小孔、异常凸起或与房间风格不协调的新设备。</p>
+        </div>
+        <div class="know-item">
+          <h3>镜面与反光陷阱</h3>
+          <p>单向镜、加装镜面支架可能被用于隐蔽拍摄。用手指贴近镜面，若指尖与倒影之间几乎没有间隙，需要提高警惕并进一步核实。</p>
+        </div>
+        <div class="know-item">
+          <h3>固定高位视角</h3>
+          <p>天花板角落、空调出风口、书架顶部等高位位置容易获得俯拍视角。进入陌生空间时，先抬头观察是否有正对床铺或更衣区的可疑点位。</p>
+        </div>
+        <div class="know-item">
+          <h3>无线与本地存储</h3>
+          <p>偷拍盗摄设备可能通过无线网络实时传输，也可能依赖存储卡本地保存。手机搜索异常热点、检查插电设备是否持续发热，都是辅助判断方式。</p>
+        </div>
+        <div class="know-item">
+          <h3>试衣间与卫生间</h3>
+          <p>挂衣钩、置物架、通风口是高频关注位置。进入后先环视四周，注意是否有朝向私密区域的孔洞或新近安装痕迹。</p>
+        </div>
+        <div class="know-item">
+          <h3>公共交通与电梯</h3>
+          <p>人员密集时，手机、背包挂件与鞋面设备可能被用来偷拍盗摄。保持对贴身距离的感知，发现镜头对准私密部位时可明确制止并寻求协助。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="legal">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">法律边界</span>
+        <h2>偷拍盗摄涉及的法律责任与维权路径</h2>
+        <p>围绕国偷盗摄的法律讨论，核心在于行为性质、情节轻重与证据完整度。不同环节的责任并不相同，维权时也需要匹配对应的处置方式。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">行政责任</span>
+          <h3>偷窥偷拍他人隐私</h3>
+          <p>在私密空间或针对私密部位进行偷拍盗摄，可能面临治安管理层面的处罚。此类情形的关键在于行为是否侵犯他人隐私、是否造成传播后果。</p>
+        </article>
+        <article class="card">
+          <span class="tag">民事责任</span>
+          <h3>场所安全保障义务</h3>
+          <p>酒店、民宿、健身房等经营场所若未履行必要的安全检查与管理义务，导致顾客隐私受损，可能承担相应民事赔偿责任。</p>
+        </article>
+        <article class="card">
+          <span class="tag">刑事责任</span>
+          <h3>制作传播淫秽物品</h3>
+          <p>若偷拍盗摄内容被用于制作、复制、贩卖或传播，情节严重时可能触及刑事法律责任。内容传播链条上的每一个环节都可能被追责。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维权路径</span>
+          <h3>报警、取证、投诉</h3>
+          <p>发现可疑设备后，优先报警并配合取证；同时可向场所管理方、平台客服与属地监管部门投诉，形成完整的处置记录。</p>
+        </article>
+      </div>
+      <ul class="timeline" style="margin-top:2rem;">
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月</time>
+          <h3>多地开展住宿场所隐私安全检查</h3>
+          <p>围绕国偷盗摄风险，部分城市对短租民宿与连锁酒店开展专项检查，重点排查客房内可疑电子设备与异常网络热点。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-09">2026 年 10 月</time>
+          <h3>公共场所反偷拍提示标识增多</h3>
+          <p>部分商场更衣区与健身场馆在入口处增设隐私安全提示，明确禁止拍摄并公布举报电话，提升现场处置效率。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-22">2026 年 8 月</time>
+          <h3>反偷拍检测服务需求上升</h3>
+          <p>随着偷拍盗摄话题持续受到关注，专业检测与自查工具的使用率明显提高，个人入住前的主动检查逐渐成为习惯。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">案例观察</span>
+        <h2>典型场景复盘与可复用的处置经验</h2>
+        <p>以下案例以场景类型归类，重点在处置动作而非细节描写。筛选标签可快速定位你关心的场所，搜索框支持按关键词过滤卡片标题与摘要。</p>
+      </div>
+      <div class="search-wrap">
+        <input id="caseSearch" type="search" placeholder="搜索场景，如：民宿、更衣室、电梯" aria-label="搜索案例场景">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+        <span class="search-hint" id="searchHint">共 4 条观察记录</span>
+      </div>
+      <div class="filter-bar" role="group" aria-label="案例标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="住宿" type="button">住宿</button>
+        <button class="chip" data-filter="更衣" type="button">更衣</button>
+        <button class="chip" data-filter="交通" type="button">交通</button>
+      </div>
+      <div class="grid grid-2" id="caseGrid">
+        <article class="card case-card" data-tags="住宿">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=70" alt="酒店客房内的烟雾报警器与天花板角落，是偷拍盗摄自查重点位置" loading="lazy" width="900" height="600">
+          <div class="case-body">
+            <div class="case-meta"><span>住宿场景</span><span>2026-11-26</span></div>
+            <h3>短租民宿烟雾报警器异常</h3>
+            <p>入住后抬头检查天花板的烟雾报警器，发现侧面有黑色小孔且外壳较新。处理方式：拍照记录位置与时间，不擅自拆卸，联系房东与平台客服并报警，由警方现场核查。</p>
+            <div class="case-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-count">36</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case-card" data-tags="更衣">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="商场试衣间入口，进入前应检查挂钩与镜面是否存在偷拍盗摄隐患" loading="lazy" width="900" height="600">
+          <div class="case-body">
+            <div class="case-meta"><span>更衣场景</span><span>2026-11-12</span></div>
+            <h3>试衣间挂钩方向异常</h3>
+            <p>试衣间内的挂钩正对镜面，且挂钩底部有细缝。可通过手感与手电斜照检查，确认无镜头后正常使用；若发现异常，应立即退出并通知店员封锁现场。</p>
+            <div class="case-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-count">28</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case-card" data-tags="交通">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=70" alt="城市公共交通车厢内人流密集，需注意贴身距离与可疑拍摄动作" loading="lazy" width="900" height="600">
+          <div class="case-body">
+            <div class="case-meta"><span>交通场景</span><span>2026-10-30</span></div>
+            <h3>车厢内手机镜头异常朝向</h3>
+            <p>拥挤车厢中，发现有人将手机置于包侧并保持固定角度。可先移动到监控覆盖区域，明确表达制止并请周围乘客协助，随后向站台工作人员求助。</p>
+            <div class="case-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-count">41</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case-card" data-tags="住宿 更衣">
+          <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=70" alt="健身房更衣区储物柜与通风口，是偷拍盗摄风险较高的区域" loading="lazy" width="900" height="600">
+          <div class="case-body">
+            <div class="case-meta"><span>健身场景</span><span>2026-10-15</span></div>
+            <h3>更衣区通风口反光点</h3>
+            <p>用手电斜照通风口格栅，发现微弱反光点。保持距离拍照记录后通知场馆管理方，由工作人员断电检查并调取监控，避免个人直接接触可疑设备。</p>
+            <div class="case-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-count">33</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的观察记录，试试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">自查指南</span>
+        <h2>个人与场所都能用的反偷拍盗摄清单</h2>
+        <p>国偷盗摄防范不需要专业设备，关键是形成固定的检查顺序。下面按进入空间后的动线排列，便于记忆和执行。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>进门先抬头</h3>
+          <p>观察天花板角落、烟雾报警器、空调出风口与灯具边缘，重点看是否有正对床铺或更衣区的小孔。</p>
+        </article>
+        <article class="card">
+          <h3>正对区域重点看</h3>
+          <p>床铺、淋浴区、马桶与试衣镜是偷拍盗摄高风险朝向。站在这些位置反向观察，更容易发现异常点位。</p>
+        </article>
+        <article class="card">
+          <h3>手电斜照找反光</h3>
+          <p>关闭部分光源，用手机手电以低角度扫过可疑表面，镜头玻璃通常会出现明显反光。</p>
+        </article>
+        <article class="card">
+          <h3>检查异常新设备</h3>
+          <p>与房间风格不协调的插座、闹钟、路由器值得留意，尤其注意不该存在的充电线与指示灯。</p>
+        </article>
+        <article class="card">
+          <h3>镜面做指距测试</h3>
+          <p>指尖贴近镜面，若倒影几乎无缝贴合，需进一步核实是否为单向镜，并检查镜面周边是否有加装结构。</p>
+        </article>
+        <article class="card">
+          <h3>发现后先保现场</h3>
+          <p>拍照录像记录位置与时间，不擅自拆卸，联系场所管理方并报警，必要时请同行者共同见证。</p>
+        </article>
+      </div>
+      <div class="author-box" style="margin-top:2rem;">
+        <div class="avatar" aria-hidden="true">安</div>
+        <div>
+          <h3>隐私安全观察站</h3>
+          <p>持续关注国偷盗摄相关资讯、场所安全与个人防护方法，内容以可执行的检查动作和处置流程为主。</p>
+          <button class="btn" id="authorBtn" type="button">查看编辑说明</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于偷拍盗摄的高频疑问</h2>
+        <p>以下问题来自读者在隐私安全咨询中的常见困惑，回答侧重实际操作与风险边界。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机能检测出偷拍盗摄设备吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>手机可作为辅助工具。手电筒可用于寻找镜头反光，部分机型可通过网络扫描发现异常热点。但手机检测存在局限，不能替代专业设备与人工排查。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现可疑设备后可以直接拆下来吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不建议擅自拆卸。自行拆下可能破坏证据链，也可能引发责任争议。更稳妥的方式是保持现场、拍照录像并报警，由警方或专业人员处置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短租民宿和酒店，哪类场所风险更高？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>风险高低更多取决于管理规范程度，而非场所类型。无论入住哪类住宿，进入房间后按固定顺序检查一遍，都是成本最低的防护动作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在公共场所被偷拍，可以要求对方删除照片吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以明确表达制止并要求删除，同时保留现场证据并寻求场所工作人员或警方协助。避免发生肢体冲突，优先保障自身安全。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">场所经营者应承担哪些隐私保护义务？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>包括定期巡查、对可疑设备及时排查、设置隐私提示与举报渠道，以及在事件发生后配合调查。管理记录越完整，责任边界越清晰。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>国偷盗摄 · 隐私安全观察站</h3>
+      <p>聚焦偷拍盗摄手法识别、法律边界与场所自查，输出可执行的隐私防护方法，帮助个人与经营场所建立稳定的安全习惯。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#overview">现状洞察</a></li>
+        <li><a href="#types">手法识别</a></li>
+        <li><a href="#legal">法律边界</a></li>
+        <li><a href="#cases">案例观察</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>安全提示</h3>
+      <ul>
+        <li><a href="#guide">入住自查清单</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 国偷盗摄 · 隐私安全观察站</span>
+    <span>内容用于隐私安全科普，发现可疑情况请及时报警</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="authorModalTitle">编辑说明</h3>
+    <p>本专题由隐私安全观察站编辑整理，内容围绕国偷盗摄相关话题，面向普通读者与场所经营者，重点提供可执行的检查与处置建议。</p>
+    <p>文中案例以场景类型归纳，不涉及具体个人信息。若你遇到可疑设备或偷拍盗摄行为，请优先保障人身安全并及时报警。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "国偷盗摄 · 隐私安全观察站",
+      "url": "https://example.com/guotoudaoshe",
+      "description": "围绕国偷盗摄话题，提供偷拍盗摄手法识别、法律边界、自查指南与案例观察。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "隐私安全观察站",
+      "url": "https://example.com",
+      "description": "关注偷拍盗摄防范与个人隐私保护的资讯站点。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '☰ 收起' : '☰ 菜单';
+  });
+
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2000);
+  }
+
+  /* like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var count = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? count + 1 : count - 1;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card && card.querySelector('h3') ? card.querySelector('h3').textContent : '国偷盗摄专题';
+      var link = window.location.href.split('#')[0] + '#' + (card ? card.id || 'cases' : 'cases');
+      var text = title + ' ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          fallbackCopy(text);
+        });
+      } else {
+        fallbackCopy(text);
+      }
+    });
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('链接已复制');
+    }catch(err){
+      showToast('复制失败，请手动复制');
+    }
+    document.body.removeChild(ta);
+  }
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        var a = other.querySelector('.faq-a');
+        if(a) a.style.maxHeight = null;
+        var oq = other.querySelector('.faq-q');
+        if(oq) oq.setAttribute('aria-expanded', 'false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        q.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  /* case filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var caseCards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case-card'));
+  var searchInput = document.getElementById('caseSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    caseCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var text = card.textContent.toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    searchHint.textContent = '当前显示 ' + visible + ' 条观察记录';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* author modal */
+  var authorModal = document.getElementById('authorModal');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    authorModal.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){
+    authorModal.classList.remove('show');
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') authorModal.classList.remove('show');
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
